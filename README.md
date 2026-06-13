@@ -53,3 +53,4 @@ El servidor de desarrollo de Vite corre por defecto en `http://localhost:5173`.
 
 Ejecuta `npm run build` y publica la carpeta `dist`. La navegacion interna usa hash routes (`#inicio`, `#galeria`, `#admin`), por lo que funciona en hosting estatico sin reglas de rewrite.
 # sandia
+# sandia
