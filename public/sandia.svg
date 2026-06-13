@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="sandia">
+  <defs>
+    <linearGradient id="slice" x1="8" x2="56" y1="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff00ff" />
+      <stop offset="0.58" stop-color="#ff00ff" />
+      <stop offset="0.6" stop-color="#39ff14" />
+      <stop offset="1" stop-color="#39ff14" />
+    </linearGradient>
+  </defs>
+  <path fill="#050808" d="M0 0h64v64H0z" />
+  <path fill="url(#slice)" stroke="#00f2ff" stroke-width="2" d="M10 11c24 1 43 20 43 43C29 53 10 34 10 11Z" />
+  <path fill="#050808" d="M24 25c4 4 4 9 0 13-5-4-5-9 0-13Zm12 12c4 4 4 9 0 13-5-4-5-9 0-13Z" />
+</svg>
